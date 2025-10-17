@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b2a9358248881d8c093d21520bc0f5ee {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b2a9358248881d8c093d21520bc0f5ee" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b2a9358248881d8c093d21520bc0f5ee = L.map(
+                "map_b2a9358248881d8c093d21520bc0f5ee",
+                {
+                    center: [20.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 2,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a432a8e1851aff4290812badcc30908d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_a432a8e1851aff4290812badcc30908d.addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+            var circle_marker_c791c494ac0da8cd19e41790329f5ac5 = L.circleMarker(
+                [33.7544657, -84.3898151],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.57, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_f55555f253971f9daf262d6376274b72 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_8743dfc7d647017fbf993752bf1f04a6 = $(`<div id="html_8743dfc7d647017fbf993752bf1f04a6" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Atlanta</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 5.1%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 26</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_f55555f253971f9daf262d6376274b72.setContent(html_8743dfc7d647017fbf993752bf1f04a6);
+            
+        
+
+        circle_marker_c791c494ac0da8cd19e41790329f5ac5.bindPopup(popup_f55555f253971f9daf262d6376274b72)
+        ;
+
+        
+    
+    
+            var circle_marker_643f2a67b6ccf8c775260711bf03d765 = L.circleMarker(
+                [43.6534817, -79.3839347],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.57, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_293cf6a340c506befeed36983762db95 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_f3658e7ecd00b15f4c6481258ace9061 = $(`<div id="html_f3658e7ecd00b15f4c6481258ace9061" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Toronto</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 5.1%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 26</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_293cf6a340c506befeed36983762db95.setContent(html_f3658e7ecd00b15f4c6481258ace9061);
+            
+        
+
+        circle_marker_643f2a67b6ccf8c775260711bf03d765.bindPopup(popup_293cf6a340c506befeed36983762db95)
+        ;
+
+        
+    
+    
+            var circle_marker_151d9d3caa075f2909e6044168886339 = L.circleMarker(
+                [25.7741728, -80.19362],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.37, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_53baea210a9b6b51847927e23f98cef0 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_f15234da7662f57a24e7370c2ce8196e = $(`<div id="html_f15234da7662f57a24e7370c2ce8196e" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Miami</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 4.7%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 24</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_53baea210a9b6b51847927e23f98cef0.setContent(html_f15234da7662f57a24e7370c2ce8196e);
+            
+        
+
+        circle_marker_151d9d3caa075f2909e6044168886339.bindPopup(popup_53baea210a9b6b51847927e23f98cef0)
+        ;
+
+        
+    
+    
+            var circle_marker_d58025529ef470795f8dad852ba72869 = L.circleMarker(
+                [59.9133301, 10.7389701],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.175, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_feb554d08dcb83bbf847351cc4025dc8 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_631d6a124c73dc6c260f6924c59ce78d = $(`<div id="html_631d6a124c73dc6c260f6924c59ce78d" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Oslo</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 4.3%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 22</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_feb554d08dcb83bbf847351cc4025dc8.setContent(html_631d6a124c73dc6c260f6924c59ce78d);
+            
+        
+
+        circle_marker_d58025529ef470795f8dad852ba72869.bindPopup(popup_feb554d08dcb83bbf847351cc4025dc8)
+        ;
+
+        
+    
+    
+            var circle_marker_08cbfa030ffea7c84746ccee870ee0c8 = L.circleMarker(
+                [-23.5506507, -46.6333824],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.175, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_43288cc2663750d5cf27d02c18fe1acc = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_b5496aa40389b5de2988b66e8424d643 = $(`<div id="html_b5496aa40389b5de2988b66e8424d643" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">São Paulo</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 4.3%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 22</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_43288cc2663750d5cf27d02c18fe1acc.setContent(html_b5496aa40389b5de2988b66e8424d643);
+            
+        
+
+        circle_marker_08cbfa030ffea7c84746ccee870ee0c8.bindPopup(popup_43288cc2663750d5cf27d02c18fe1acc)
+        ;
+
+        
+    
+    
+            var circle_marker_94eabc09a930162212b137845fab1c11 = L.circleMarker(
+                [42.3554334, -71.060511],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.175, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_0ea8ba4377cfc7046ea7400a858e34a8 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_ba4a53c35ce893cfd74904fa7f782c2c = $(`<div id="html_ba4a53c35ce893cfd74904fa7f782c2c" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Boston</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 4.3%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 22</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_0ea8ba4377cfc7046ea7400a858e34a8.setContent(html_ba4a53c35ce893cfd74904fa7f782c2c);
+            
+        
+
+        circle_marker_94eabc09a930162212b137845fab1c11.bindPopup(popup_0ea8ba4377cfc7046ea7400a858e34a8)
+        ;
+
+        
+    
+    
+            var circle_marker_d895dd65fb63d484a7354150d61914f0 = L.circleMarker(
+                [52.5173885, 13.3951309],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.975, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_44a9b129324e1b8dcd6d85dfd1c56f82 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_f7959797f918f0a8b206b23aabca57bb = $(`<div id="html_f7959797f918f0a8b206b23aabca57bb" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Berlin</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 4.0%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 20</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_44a9b129324e1b8dcd6d85dfd1c56f82.setContent(html_f7959797f918f0a8b206b23aabca57bb);
+            
+        
+
+        circle_marker_d895dd65fb63d484a7354150d61914f0.bindPopup(popup_44a9b129324e1b8dcd6d85dfd1c56f82)
+        ;
+
+        
+    
+    
+            var circle_marker_deb53f4a055a816195c91efdd6a62e63 = L.circleMarker(
+                [37.7792588, -122.4193286],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.975, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_72c27b3a70370ffcf44e6dd1a57cdb92 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_dd502f427dd57af4b4b0b32995522491 = $(`<div id="html_dd502f427dd57af4b4b0b32995522491" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">San Francisco</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 4.0%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 20</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_72c27b3a70370ffcf44e6dd1a57cdb92.setContent(html_dd502f427dd57af4b4b0b32995522491);
+            
+        
+
+        circle_marker_deb53f4a055a816195c91efdd6a62e63.bindPopup(popup_72c27b3a70370ffcf44e6dd1a57cdb92)
+        ;
+
+        
+    
+    
+            var circle_marker_96bbbc5e8a42f764833b65a1b417c71a = L.circleMarker(
+                [29.7589382, -95.3676974],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.78, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_849cd8dd96ca6829f314c2fa7eb0420d = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_daff19fefae0cbb88f0bb5e6672f224c = $(`<div id="html_daff19fefae0cbb88f0bb5e6672f224c" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Houston</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 3.6%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 18</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_849cd8dd96ca6829f314c2fa7eb0420d.setContent(html_daff19fefae0cbb88f0bb5e6672f224c);
+            
+        
+
+        circle_marker_96bbbc5e8a42f764833b65a1b417c71a.bindPopup(popup_849cd8dd96ca6829f314c2fa7eb0420d)
+        ;
+
+        
+    
+    
+            var circle_marker_1f62fe1872e65983dbb69ac0de85da27 = L.circleMarker(
+                [47.6038321, -122.330062],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.78, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_0ce642426416c6fd1d3badadedf5f20b = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_1059c653a785f85d3b630bebf96e292f = $(`<div id="html_1059c653a785f85d3b630bebf96e292f" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Seattle</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 3.6%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 18</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_0ce642426416c6fd1d3badadedf5f20b.setContent(html_1059c653a785f85d3b630bebf96e292f);
+            
+        
+
+        circle_marker_1f62fe1872e65983dbb69ac0de85da27.bindPopup(popup_0ce642426416c6fd1d3badadedf5f20b)
+        ;
+
+        
+    
+    
+            var circle_marker_25ace9c79de40b93ade546889bf03d3f = L.circleMarker(
+                [41.8755616, -87.6244212],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.58, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_8e7a53bae6ee1a0aab25f3374ba43eb6 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_3ab2469137d8b4c7e703b47b909bbf80 = $(`<div id="html_3ab2469137d8b4c7e703b47b909bbf80" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Chicago</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 3.2%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 16</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_8e7a53bae6ee1a0aab25f3374ba43eb6.setContent(html_3ab2469137d8b4c7e703b47b909bbf80);
+            
+        
+
+        circle_marker_25ace9c79de40b93ade546889bf03d3f.bindPopup(popup_8e7a53bae6ee1a0aab25f3374ba43eb6)
+        ;
+
+        
+    
+    
+            var circle_marker_dbb916488f2439b73bd8fe741474df95 = L.circleMarker(
+                [34.0536909, -118.242766],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.58, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_f621b81138c01100666f70e5581dafb1 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_f60b8fa7c95a7120ac3f23402de5d379 = $(`<div id="html_f60b8fa7c95a7120ac3f23402de5d379" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Los Angeles</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 3.2%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 16</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_f621b81138c01100666f70e5581dafb1.setContent(html_f60b8fa7c95a7120ac3f23402de5d379);
+            
+        
+
+        circle_marker_dbb916488f2439b73bd8fe741474df95.bindPopup(popup_f621b81138c01100666f70e5581dafb1)
+        ;
+
+        
+    
+    
+            var circle_marker_23f890f395fd1d0d010086721bde53bc = L.circleMarker(
+                [-34.6095579, -58.3887904],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.58, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_1ad6dc3faf77f847f29bb306f0994dd1 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_090dbeed18a0eefbc45629f000ff807a = $(`<div id="html_090dbeed18a0eefbc45629f000ff807a" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Buenos Aires</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 3.2%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 16</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_1ad6dc3faf77f847f29bb306f0994dd1.setContent(html_090dbeed18a0eefbc45629f000ff807a);
+            
+        
+
+        circle_marker_23f890f395fd1d0d010086721bde53bc.bindPopup(popup_1ad6dc3faf77f847f29bb306f0994dd1)
+        ;
+
+        
+    
+    
+            var circle_marker_f07fd44af0fefc51d5ec0680cc72872b = L.circleMarker(
+                [51.4893335, -0.1440551],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.58, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_eb486701b410a733af08f659d83a8521 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_c3cfefdf4286d3a62f1c67708aba27dd = $(`<div id="html_c3cfefdf4286d3a62f1c67708aba27dd" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">London</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 3.2%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 16</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_eb486701b410a733af08f659d83a8521.setContent(html_c3cfefdf4286d3a62f1c67708aba27dd);
+            
+        
+
+        circle_marker_f07fd44af0fefc51d5ec0680cc72872b.bindPopup(popup_eb486701b410a733af08f659d83a8521)
+        ;
+
+        
+    
+    
+            var circle_marker_67ade2da2828d5cb3e2d7acb3e17e5fb = L.circleMarker(
+                [59.3251172, 18.0710935],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.58, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_cb655501eefc75bc3750c9794f17ed8c = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_b55b94001d93be81fe85178d7da7c88b = $(`<div id="html_b55b94001d93be81fe85178d7da7c88b" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Stockholm</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 3.2%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 16</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_cb655501eefc75bc3750c9794f17ed8c.setContent(html_b55b94001d93be81fe85178d7da7c88b);
+            
+        
+
+        circle_marker_67ade2da2828d5cb3e2d7acb3e17e5fb.bindPopup(popup_cb655501eefc75bc3750c9794f17ed8c)
+        ;
+
+        
+    
+    
+            var circle_marker_7c7b898987d52cc54c279f37acf0945b = L.circleMarker(
+                [30.2711286, -97.7436995],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.385, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_1f30d73a8f1850e45230282efdfe18e9 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_8397297aba49cf68fed007c78d6f1dbf = $(`<div id="html_8397297aba49cf68fed007c78d6f1dbf" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Austin</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 2.8%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 14</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_1f30d73a8f1850e45230282efdfe18e9.setContent(html_8397297aba49cf68fed007c78d6f1dbf);
+            
+        
+
+        circle_marker_7c7b898987d52cc54c279f37acf0945b.bindPopup(popup_1f30d73a8f1850e45230282efdfe18e9)
+        ;
+
+        
+    
+    
+            var circle_marker_179754c15a8903a8dab982878e1681f8 = L.circleMarker(
+                [19.054999, 72.8692035],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.385, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_22743635a6833c50a3ea9a831cd0d126 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_c2d0b5740160c57846ae206dd76bc1bd = $(`<div id="html_c2d0b5740160c57846ae206dd76bc1bd" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Mumbai</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 2.8%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 14</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_22743635a6833c50a3ea9a831cd0d126.setContent(html_c2d0b5740160c57846ae206dd76bc1bd);
+            
+        
+
+        circle_marker_179754c15a8903a8dab982878e1681f8.bindPopup(popup_22743635a6833c50a3ea9a831cd0d126)
+        ;
+
+        
+    
+    
+            var circle_marker_81c4f346f30b624254f05de92dfd921b = L.circleMarker(
+                [52.3730796, 4.8924534],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.385, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_f72497c64a07e8d553653d2cafbc3a69 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_851b4e631c024d9bcd97f8dc388243e3 = $(`<div id="html_851b4e631c024d9bcd97f8dc388243e3" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Amsterdam</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 2.8%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 14</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_f72497c64a07e8d553653d2cafbc3a69.setContent(html_851b4e631c024d9bcd97f8dc388243e3);
+            
+        
+
+        circle_marker_81c4f346f30b624254f05de92dfd921b.bindPopup(popup_f72497c64a07e8d553653d2cafbc3a69)
+        ;
+
+        
+    
+    
+            var circle_marker_c647191b6697f9d0433a2d07cd56ff7b = L.circleMarker(
+                [-33.8698439, 151.2082848],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.385, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_88d509d0f6d4ce3fe2fab0061e6cc53d = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_5654d011b55ff2f04b537042f400430f = $(`<div id="html_5654d011b55ff2f04b537042f400430f" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Sydney</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 2.8%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 14</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_88d509d0f6d4ce3fe2fab0061e6cc53d.setContent(html_5654d011b55ff2f04b537042f400430f);
+            
+        
+
+        circle_marker_c647191b6697f9d0433a2d07cd56ff7b.bindPopup(popup_88d509d0f6d4ce3fe2fab0061e6cc53d)
+        ;
+
+        
+    
+    
+            var circle_marker_7a0fea893ecabd06fc8832dc03ef398c = L.circleMarker(
+                [55.6867243, 12.5700724],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.32, "stroke": true, "weight": 2}
+            ).addTo(map_b2a9358248881d8c093d21520bc0f5ee);
+        
+    
+        var popup_a13db10b8dc0db18a7966fe805c82293 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_f31e40730ffc5a2fa66d58c42a7ac2cc = $(`<div id="html_f31e40730ffc5a2fa66d58c42a7ac2cc" style="width: 100.0%; height: 100.0%;">                 <div style="font-family: Arial; font-size: 14px;">                     <h4 style="margin: 5px 0; color: #2c3e50;">Copenhagen</h4>                     <p style="margin: 3px 0;"><b>Estimated:</b> 2.6%</p>                     <p style="margin: 3px 0;"><b>Mentions:</b> 13</p>                     <p style="margin: 3px 0;"><b>Confidence:</b> <span style="color: green;">High</span></p>                 </div>                 </div>`)[0];
+                popup_a13db10b8dc0db18a7966fe805c82293.setContent(html_f31e40730ffc5a2fa66d58c42a7ac2cc);
+            
+        
+
+        circle_marker_7a0fea893ecabd06fc8832dc03ef398c.bindPopup(popup_a13db10b8dc0db18a7966fe805c82293)
+        ;
+
+        
+    
+</script>
+</html>
